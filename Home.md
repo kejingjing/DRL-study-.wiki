@@ -13,4 +13,6 @@ DRL&ADS系列之(3): ADS软硬件分析及DRL在Torcs中的应用
 2、郭宪博士2017年写的《深入浅出强化学习：原理入门》，这是一本入门级别的书，语言通俗易懂
 3、《Algorithm for reinforcement learning》,Morgan&Claypool的书推荐大家看
 4、《Reinforcement learning and dynamic programming using function approximators》
-视频：David Sliver在UCL的视频，youtube有对应资源（B站上有中文字幕，英语一般的伙伴有福气了）总之，只要你想学习，总会找到很多资源的，同时搞科研和技术，建议学会科学上网
+视频：David Sliver在UCL的视频，youtube有对应资源（B站上有中文字幕，英语一般的伙伴有福气了）总之，只要你想学习，总会找到很多资源的，同时搞科研和技术，建议学会科学上网.
+# **超级有效的学习强化学习的git源码库**
+https://github.com/search?l=Python&q=alphaGo+zero&type=Repositories&utf8=%E2%9C%93
