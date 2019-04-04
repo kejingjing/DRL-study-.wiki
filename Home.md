@@ -8,7 +8,7 @@ DRL&ADS系列之(2): 深度强化学习及算法讲解
 
 DRL&ADS系列之(3): ADS软硬件分析及DRL在Torcs中的应用 
 
-#学习资料：
+# **学习资料**：
 书籍：1、Sutton的书《Reinforcement learning: an introduction》，网上电子版（这点国外的非常良心，都是把手稿版放出来）
 2、郭宪博士2017年写的《深入浅出强化学习：原理入门》，这是一本入门级别的书，语言通俗易懂
 3、《Algorithm for reinforcement learning》,Morgan&Claypool的书推荐大家看
